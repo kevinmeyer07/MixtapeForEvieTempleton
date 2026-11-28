@@ -1,7 +1,7 @@
 // ===== YOUR CONTENT =====
 const DATA = {
   "title": "For Evie Templeton",
-  "subtitle": "A mixtape just for you, made with love.\lnUpdate: Its me from now hahaha, thank you for the autogramm, the photo and your kindness. I will put the Photo on this website as soon as I am at home.",
+  "subtitle": "A mixtape just for you, made with love.\nUpdate: Its me from now hahaha, thank you for the autogramm, the photo and your kindness. I will put the Photo on this website as soon as I am at home.",
   "songs": [
     {
       "title": "Can't Help Falling in Love - Elvis Presley - 3:06",
@@ -122,7 +122,7 @@ const DATA = {
   },
   "contact": {
     "title": "-Leader Tape-",
-    "text": "Contact\nKevin Meyer\nkevin.meyer2007@gmail.com\n+49 1522 4869396"
+    "text": "Contact\nKevin Meyer\nkevin.meyer2007@gmail.com\n+49 1522 4869396\nhttps://www.instagram.com/kevinmeyer917?fqnt=MmlsZjRlcjQ2Y3g4"
   }
 };
 const EDITABLE = false;   // open index.html#edit to edit again
