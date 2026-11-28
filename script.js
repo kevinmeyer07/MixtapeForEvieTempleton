@@ -1,7 +1,7 @@
 // ===== YOUR CONTENT =====
 const DATA = {
   "title": "For Evie Templeton",
-  "subtitle": "A mixtape just for you, made with love.",
+  "subtitle": "A mixtape just for you, made with love.\lnUpdate: Its me from now hahaha, thank you for the autogramm, the photo and your kindness. I will put the Photo on this website as soon as I am at home.",
   "songs": [
     {
       "title": "Can't Help Falling in Love - Elvis Presley - 3:06",
@@ -118,7 +118,7 @@ const DATA = {
   ],
   "foryou": {
     "title": "Hey Evie,",
-    "text": "I wish you all the best for your 18th birthday (in advance)—good health, happiness, and success.\n\nI was born in Sinsheim, Germany and was raised in a village called Lobenfeld. I love history, old things, and old music, but also new technology. My hobbies are writing stories, programming, and playing computer games. I first saw you in \"Wednesday\", and later, during an interview, I realized that you are very awake, share interests and preferences that I often recognize in myself. That’s why I made this cassette for you.\n\nI was only able to find out who your favorite artists are, not your favorite songs. However, since we have almost identical taste in music, I’ve picked out some songs that you might enjoy. I’ve also added a few bands that I think you might like as well.\n\nI’m leaving my contact details below, though I don’t expect you to reach out.\n\nHappy Birthday from Kevin Meyer\nAlles gute zum Geburtstag. :)"
+    "text": "I wish you all the best for your 18th birthday (in advance)—good health, happiness, and success.\n\nI was born in Sinsheim, Germany and was raised in a village called Lobenfeld. I love history, old things, and old music, but also new technology. My hobbies are writing stories, programming, and playing computer games. I first saw you in \"Wednesday\", and later, during an interview, I realized that you are very awake, share interests and preferences that I often recognize in myself. That’s why I made this cassette for you.\n\nI was only able to find out who your favorite artists are, not your favorite songs. However, since we have almost identical taste in music, I’ve picked out some songs that you might enjoy. I’ve also added a few bands that I think you might like as well.\n\nI’m leaving my contact details below, though I don’t expect you to reach out. But I would be the happiest person alive if you are okay with it to have a little litte short chat.\n\nHappy Birthday from Kevin Meyer\nAlles gute zum Geburtstag. :)"
   },
   "contact": {
     "title": "-Leader Tape-",
