@@ -117,6 +117,10 @@ const DATA = {
     }
   ],
   "foryou": {
+    "images": [
+      { "value": "assets/foryou-1.jpg", "caption": "" },
+      { "value": "assets/foryou-2.jpg", "caption": "" }
+    ],
     "title": "Hey Evie,",
     "text": "I wish you all the best for your 18th birthday (in advance)—good health, happiness, and success.\n\nI was born in Sinsheim, Germany and was raised in a village called Lobenfeld. I love history, old things, and old music, but also new technology. My hobbies are writing stories, programming, and playing computer games. I first saw you in \"Wednesday\", and later, during an interview, I realized that you are very awake, share interests and preferences that I often recognize in myself. That’s why I made this cassette for you.\n\nI was only able to find out who your favorite artists are, not your favorite songs. However, since we have almost identical taste in music, I’ve picked out some songs that you might enjoy. I’ve also added a few bands that I think you might like as well.\n\nI’m leaving my contact details below, though I don’t expect you to reach out. But I would be the happiest person alive if you are okay with it to have a little litte short chat like two normal persons.\n\nHappy Birthday from Kevin Meyer\nAlles gute zum Geburtstag. :)"
   },
@@ -173,7 +177,11 @@ function app(DATA, EDITABLE, CSS_SRC){
   }
 
   function foryou(){
-    return `<div class="card"><h2${E('foryou.title', 'Title')}>${esc(DATA.foryou.title)}</h2><p class="body letter"${E('foryou.text', 'Write your text…')}>${esc(DATA.foryou.text)}</p></div>`;
+    const pics = (DATA.foryou.images || []).map((im, i) => {
+      const cap = (edit || im.caption) ? `<p class="cap"${E(`foryou.images.${i}.caption`, 'Caption (optional)')}>${esc(im.caption)}</p>` : '';
+      return `<article class="card item"><img src="${esc(im.value)}" alt="">${cap}</article>`;
+    }).join('');
+    return `<div class="card"><h2${E('foryou.title', 'Title')}>${esc(DATA.foryou.title)}</h2><p class="body letter"${E('foryou.text', 'Write your text…')}>${esc(DATA.foryou.text)}</p></div>` + pics;
   }
 
   function render(){
