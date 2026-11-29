@@ -126,7 +126,7 @@ const DATA = {
   },
   "contact": {
     "title": "-Leader Tape-",
-    "text": "Contact\nKevin Meyer\nkevin.meyer2007@gmail.com\n+49 1522 4869396\nhttps://www.instagram.com/kevinmeyer917?fqnt=MmlsZjRlcjQ2Y3g4"
+    "text": "Contact\nKevin Meyer\nkevin.meyer2007@gmail.com\n+49 1522 4869396\nhttps://www.instagram.com/kevinmeyer917?fqnt=MmlsZjRlcjQ2Y3g4\n\nIf somebody from the management-team sees that side: Please give that casette with the qr-code to Evie Templeton. There are no bad intentions from my side. I put hard work in this gift."
   }
 };
 const EDITABLE = false;   // open index.html#edit to edit again
