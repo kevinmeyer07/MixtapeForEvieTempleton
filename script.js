@@ -1,7 +1,7 @@
 // ===== YOUR CONTENT =====
 const DATA = {
   "title": "For Evie Templeton",
-  "subtitle": "A mixtape just for you, made with love.\n\nUpdate: Its me from now hahaha, thank you for the autogramm, the photo and your kindness. I will put the Photo on this website as soon as I am at home.\n\nAnd I hope you have a pleasant rest of your day. :)",
+  "subtitle": "A mixtape just for you, made with love.\n\nUpdate: Its me from now hahaha, thank you for the autogramm, the photo and your kindness.",
   "songs": [
     {
       "title": "Can't Help Falling in Love - Elvis Presley - 3:06",
