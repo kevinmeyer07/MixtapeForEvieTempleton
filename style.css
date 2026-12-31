@@ -44,3 +44,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .bar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));z-index:9;display:flex;gap:6px;padding:6px;border-radius:999px;width:max-content;max-width:calc(100% - 24px)}
 .edit-pad{height:70px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.hb{font-family:Georgia,"Iowan Old Style",serif;font-size:clamp(2.5rem,12vw,4.4rem);line-height:1.1;color:#b5604a;margin-bottom:14px}
+.tabs button{flex:1 1 auto;white-space:nowrap;font-size:clamp(.76rem,3.4vw,.92rem);padding:10px 4px}
+.confetti{position:fixed;top:0;bottom:0;width:clamp(14px,calc(50vw - 325px),240px);z-index:-1;overflow:hidden;pointer-events:none}
+.confetti.left{left:0}.confetti.right{right:0}
+.confetti b{position:absolute;top:-16px;width:6px;height:11px;margin-left:-3px;border-radius:2px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(calc(100vh + 40px)) rotate(720deg) rotateY(540deg)}}
+@media (prefers-reduced-motion:reduce){.confetti{display:none}}
